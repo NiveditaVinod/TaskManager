@@ -1,0 +1,112 @@
+:root {
+  --primary: #2563eb;
+  --bg: #f9fafb;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Header */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: var(--card);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* App Container */
+.app-container {
+  max-width: 600px;
+  margin: 30px auto;
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+/* Form */
+.task-form {
+  display: flex;
+  gap: 10px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: var(--radius);
+  border: 1px solid #110707;
+}
+
+.task-form button {
+  background: var(--primary);
+  color: rgb(12, 7, 7);
+  border: none;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.filters button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.filters .active {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+/* Task List */
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-radius: var(--radius);
+  margin-bottom: 8px;
+  background: #f3f4f6;
+  cursor: grab;
+  transition: transform 0.2s ease;
+}
+
+.task.dragging {
+  opacity: 0.5;
+}
+
+.task.completed span {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 14px;
+}
